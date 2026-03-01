@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #f4f4f4; */
+    /* background: linear-gradient(135deg, #f4f4f4 0%, red 25%, green 50%, blue 75%, #e0e0e0 100%); */
+    background: linear-gradient(135deg,
+            #dfe5f0 0%,
+            #beecc5 40%,
+            #e69da3 70%,
+            #919191 100%);
+
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    max-width: 370px;
+    width: 100%;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+    border-radius: 24px;
+}
+
+.profile-card::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 33%;
+    top: 0;
+    left: 0;
+    background-color: #4070f4;
+    border-radius: 24px 24px 0 0;
+}
+
+.image {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid #4070f4;
+
+}
+
+.image .profile-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
+
+.text-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text-area .name {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.text-area .job {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.profile-card .media-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    text-decoration: none;
+}
+
+.media-buttons .link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    padding: 7px;
+    font-size: 30px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+#linkedin-btn {
+    background-color: #0A66C2;
+    color: white;
+    transition: 0.3s ease-in;
+    transform: 0.1s ease-in;
+}
+
+#linkedin-btn:hover {
+    background-color: #004182;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(214, 41, 118, 0.6);
+}
+
+#youtube-btn {
+    background-color: #FF0000;
+    color: white;
+    transition: 0.3s ease-in;
+    transform: 0.1s ease-in;
+}
+
+#youtube-btn:hover {
+    background-color: #CC0000;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(214, 41, 118, 0.6);
+}
+
+#insta-btn {
+    background: linear-gradient(45deg,
+            #feda75 0%,
+            #fa7e1e 25%,
+            #d62976 50%,
+            #962fbf 75%,
+            #4f5bd5 100%);
+    color: white;
+
+
+    color: white;
+    transition: 0.3s ease-in;
+    transform: 0.1s ease-in;
+}
+
+#insta-btn:hover {
+    background: linear-gradient(45deg,
+            #e6c45f 0%,
+            #e26d14 25%,
+            #b81f63 50%,
+            #7d22a8 75%,
+            #3f47b3 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(214, 41, 118, 0.6);
+}
+
+#git-btn {
+    background-color: #171515;
+    color: white;
+    transition: 0.3s ease-in;
+    transform: 0.1s ease-in;
+}
+
+#git-btn:hover {
+    background-color: #000000;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(214, 41, 118, 0.6);
+}
+
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.buttons .button {
+    font-size: 15px;
+    font-weight: 400;
+    border-radius: 24px;
+    padding: 3px 10px;
+    background-color: #4070f4;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease-in;
+    transform: 0.1s ease-in;
+}
+
+.buttons .button:hover {
+    background-color: #1e75cb;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(214, 41, 118, 0.6);
+}
+
+.analytics {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-items: center;
+    gap: 10px;
+}
+
+.analytics .data {
+    border-right: 2px solid rgb(219, 230, 239);
+    padding: 0 9px;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+
+.data i {
+    font-size: 18px;
+    margin-right: 6px;
+}
+
+.data:last-child {
+    border-right: none;
+}
